@@ -1,0 +1,1 @@
+class CheckMain { public static void main(String[] args) { Main.open(); System.out.println("PASS"); } }
