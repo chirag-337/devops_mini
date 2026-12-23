@@ -1,0 +1,1 @@
+class CheckBooking { public static void main(String[] args) { Desk d = new Desk(); Action a = new Booking(); assert a.run(d,"101","Asha").contains("1001"); assert d.remaining("101")==1; System.out.println("PASS"); } }
