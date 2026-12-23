@@ -10,7 +10,7 @@ class Desk {
         return 2 - (int) tickets.values().stream().filter(t -> t.train().equals(train)).count();
     }
     boolean valid(String name) {
-        return !name.isBlank() && name.length() <= 50;
+        return name.length() <= 50 && name.matches("[\\p{L}][\\p{L} .'-]*");
     }
 }
 interface Action {
