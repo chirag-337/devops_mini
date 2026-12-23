@@ -1,0 +1,1 @@
+class CheckPassengers { public static void main(String[] args) { Desk d = new Desk(); Action a = new Passengers(); d.tickets.put(1001,new Desk.Ticket("101","Asha")); assert a.run(d,"101","").contains("Asha"); System.out.println("PASS"); } }
