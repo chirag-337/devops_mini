@@ -1,0 +1,1 @@
+class CheckCancel { public static void main(String[] args) { Desk d = new Desk(); Action a = new Cancel(); d.tickets.put(1001,new Desk.Ticket("101","Asha")); assert a.run(d,"101","1001").contains("Cancelled"); assert d.tickets.isEmpty(); System.out.println("PASS"); } }
